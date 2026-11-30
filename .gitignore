@@ -1,0 +1,12 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# chaves OTAA do dispositivo (copie de include/credenciais.exemplo.h)
+include/credenciais.h
+
+# analise: segredos e dados brutos dos testes de campo (trazem a rota)
+analise/config.toml
+analise/catalogo/coletas/
+__pycache__/
+.venv/

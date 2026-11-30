@@ -1,0 +1,15 @@
+# Copie para analise/config.toml e preencha. config.toml fica fora do git.
+#
+# Qualquer campo pode vir de variavel de ambiente, no formato <SECAO>_<CHAVE>,
+# que vence o arquivo. Prefira assim para a chave:
+#
+#   $env:TTN_API_KEY = "NNSXS...."
+
+[ttn]
+region = "au1"                 # au1 | eu1 | nam1
+app_id = ""                    # id da aplicacao na TTN
+device_id = ""                 # opcional: filtra o storage por end-device
+# Chave com escopo minimo: "Read application traffic (uplink and downlink)".
+api_key = ""
+storage_window = "12h"         # parametro `last` da Storage Integration
+page_limit = 1000              # a API trunca em 1000; o cliente pagina com `after`

@@ -1,0 +1,4 @@
+# Python 3.11 ou mais novo (usa tomllib).
+requests>=2.31
+matplotlib>=3.8
+pillow>=10.0

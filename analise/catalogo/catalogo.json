@@ -1,0 +1,681 @@
+{
+  "coletas": [
+    {
+      "id": "2026-10-26_rota-utfpr",
+      "rotulo": "rota-utfpr",
+      "fonte": "Storage da TTN, 2026-10-26",
+      "nomes": {
+        "260D7FC2": "Percurso 1",
+        "260D78C8": "Percurso 2"
+      },
+      "min_uplinks": 20,
+      "criada_em": "2026-10-26 23:48",
+      "sd": true,
+      "eventos": false
+    },
+    {
+      "id": "2026-10-30_rota-utfpr",
+      "rotulo": "rota-utfpr",
+      "fonte": "Storage da TTN, 2026-10-30 17:02 a 2026-10-30 18:56",
+      "nomes": {
+        "260D08BC": "Percurso 3",
+        "260DBF7D": "Percurso 4",
+        "260D9432": "Percurso 5",
+        "260D346C": "Percurso 6",
+        "260DC960": "Percurso 7"
+      },
+      "min_uplinks": 20,
+      "criada_em": "2026-10-30 17:23",
+      "sd": true,
+      "eventos": true
+    }
+  ],
+  "testes": [
+    {
+      "id": "C01",
+      "coleta": "2026-10-26_rota-utfpr",
+      "sessao": "260D7FC2",
+      "rota": "Contorno da UTFPR Câmpus Toledo; até ~700 m da base",
+      "condicoes": "",
+      "notas": "SD parou de gravar às 20:30:34 (id 56) e não voltou nos reboots",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": "versão anterior, sem a telemetria no payload; mesmo algoritmo, piso SF9"
+      },
+      "nome_na_coleta": "Percurso 1",
+      "data": "2026-10-26",
+      "metricas": {
+        "inicio": "2026-10-26 20:21:37",
+        "fim": "20:40:21",
+        "duracao_min": 18.7,
+        "uplinks": 115,
+        "uplinks_novos": 30,
+        "uplinks_retx": 85,
+        "gerados": 113,
+        "recebidos": 91,
+        "entrega": 0.8053,
+        "pulados": 11,
+        "pendentes": 11,
+        "ids_pulados": [
+          0,
+          5,
+          7,
+          10,
+          11,
+          52,
+          54,
+          56,
+          62,
+          72,
+          83
+        ],
+        "ids_pulados_no_ar": [
+          5,
+          7,
+          10,
+          11,
+          52,
+          54,
+          56
+        ],
+        "entrega_ate_ponteiro": 0.8778,
+        "apagao_s": 379,
+        "apagao_gerados": 38,
+        "apagao_recebidos": 34,
+        "entrega_apagao": 0.8947,
+        "dreno_s": 552,
+        "dreno_por_apagao": 1.46,
+        "atraso_apagao_med_s": 563,
+        "atraso_apagao_max_s": 572,
+        "atraso_fora_med_s": 10,
+        "copias_redundantes": 24,
+        "airtime_s": 26.5,
+        "sf": {
+          "9": 112,
+          "10": 1,
+          "11": 1,
+          "12": 1
+        },
+        "rssi_med": -120.1,
+        "snr_med": 3.8,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 0,
+        "horario_sd": 56
+      }
+    },
+    {
+      "id": "C02",
+      "coleta": "2026-10-26_rota-utfpr",
+      "sessao": "260D78C8",
+      "rota": "Contorno da UTFPR Câmpus Toledo; até ~700 m da base",
+      "condicoes": "",
+      "notas": "GPS sem fix nos ids 0-19 (~3 min 20 s após o boot); SD não gravou",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": "versão anterior, sem a telemetria no payload; mesmo algoritmo, piso SF9"
+      },
+      "nome_na_coleta": "Percurso 2",
+      "data": "2026-10-26",
+      "metricas": {
+        "inicio": "2026-10-26 20:41:10",
+        "fim": "20:59:34",
+        "duracao_min": 18.4,
+        "uplinks": 133,
+        "uplinks_novos": 35,
+        "uplinks_retx": 98,
+        "gerados": 110,
+        "recebidos": 101,
+        "entrega": 0.9182,
+        "pulados": 3,
+        "pendentes": 6,
+        "ids_pulados": [
+          7,
+          81,
+          87
+        ],
+        "ids_pulados_no_ar": [
+          7,
+          87
+        ],
+        "entrega_ate_ponteiro": 0.9674,
+        "apagao_s": 377,
+        "apagao_gerados": 38,
+        "apagao_recebidos": 37,
+        "entrega_apagao": 0.9737,
+        "dreno_s": 466,
+        "dreno_por_apagao": 1.24,
+        "atraso_apagao_med_s": 492,
+        "atraso_apagao_max_s": 505,
+        "atraso_fora_med_s": 12,
+        "copias_redundantes": 32,
+        "airtime_s": 31.7,
+        "sf": {
+          "9": 129,
+          "10": 1,
+          "11": 1,
+          "12": 2
+        },
+        "rssi_med": -122.6,
+        "snr_med": -0.0,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 19,
+        "horario_sd": null
+      }
+    },
+    {
+      "id": "C03",
+      "coleta": "2026-10-30_rota-utfpr",
+      "sessao": "260D08BC",
+      "rota": "mesma rota de 26/10 (saída e volta à base)",
+      "condicoes": "tarde; piso SF9; SD funcionando desde o boot",
+      "notas": "encerrado com reinicio as 17:25:38, fila ainda drenando (backlog ~135)",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": ""
+      },
+      "nome_na_coleta": "Percurso 3",
+      "data": "2026-10-30",
+      "metricas": {
+        "inicio": "2026-10-30 17:02:47",
+        "fim": "17:25:38",
+        "duracao_min": 22.8,
+        "uplinks": 132,
+        "uplinks_novos": 33,
+        "uplinks_retx": 99,
+        "gerados": 136,
+        "recebidos": 106,
+        "entrega": 0.7794,
+        "pulados": 10,
+        "pendentes": 20,
+        "ids_pulados": [
+          2,
+          11,
+          23,
+          31,
+          35,
+          53,
+          62,
+          63,
+          75,
+          89
+        ],
+        "ids_pulados_no_ar": [
+          11,
+          23,
+          31,
+          35,
+          62,
+          63,
+          75
+        ],
+        "entrega_ate_ponteiro": 0.901,
+        "apagao_s": 432,
+        "apagao_gerados": 43,
+        "apagao_recebidos": 39,
+        "entrega_apagao": 0.907,
+        "dreno_s": 617,
+        "dreno_por_apagao": 1.43,
+        "atraso_apagao_med_s": 587,
+        "atraso_apagao_max_s": 622,
+        "atraso_fora_med_s": 43,
+        "copias_redundantes": 26,
+        "airtime_s": 35.7,
+        "sf": {
+          "9": 130,
+          "12": 2
+        },
+        "rssi_med": -124.2,
+        "snr_med": -3.6,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 1,
+        "horario_sd": 137,
+        "telemetria": {
+          "backlog_max": 135,
+          "dl_rssi_med": -116,
+          "dl_snr_med": -9.5,
+          "gps_sem_fix_uplinks": 1,
+          "sd_remontado": false,
+          "sd_falha_primeira": null
+        },
+        "eventos": {
+          "tx_dispositivo": 163,
+          "tx_ttn": 132,
+          "sd_completo": true,
+          "perda_subida": 0.1902,
+          "confirmados": 31,
+          "confirmados_com_ack": 26,
+          "taxa_ack": 0.8387,
+          "sem_ack_subida": 4,
+          "sem_ack_descida": 1,
+          "tentativas_media_conf": 3.3548,
+          "dr": {
+            "0": 9,
+            "1": 3,
+            "2": 1,
+            "3": 150
+          }
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "coleta": "2026-10-30_rota-utfpr",
+      "sessao": "260DBF7D",
+      "rota": "mesma rota de 26/10 (saída e volta à base)",
+      "condicoes": "tarde; piso SF9; SD funcionando desde o boot",
+      "notas": "encerrado com reinicio as 17:47:00, fila ainda drenando (backlog ~124)",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": ""
+      },
+      "nome_na_coleta": "Percurso 4",
+      "data": "2026-10-30",
+      "metricas": {
+        "inicio": "2026-10-30 17:25:54",
+        "fim": "17:47:00",
+        "duracao_min": 21.1,
+        "uplinks": 112,
+        "uplinks_novos": 33,
+        "uplinks_retx": 79,
+        "gerados": 121,
+        "recebidos": 89,
+        "entrega": 0.7355,
+        "pulados": 14,
+        "pendentes": 18,
+        "ids_pulados": [
+          10,
+          11,
+          29,
+          31,
+          34,
+          35,
+          44,
+          70,
+          72,
+          77,
+          83,
+          84,
+          86,
+          87
+        ],
+        "ids_pulados_no_ar": [
+          10,
+          11,
+          29,
+          31,
+          34,
+          35,
+          44,
+          70,
+          77,
+          83,
+          84,
+          86,
+          87
+        ],
+        "entrega_ate_ponteiro": 0.8478,
+        "apagao_s": 384,
+        "apagao_gerados": 38,
+        "apagao_recebidos": 32,
+        "entrega_apagao": 0.8421,
+        "dreno_s": 539,
+        "dreno_por_apagao": 1.4,
+        "atraso_apagao_med_s": 523,
+        "atraso_apagao_max_s": 547,
+        "atraso_fora_med_s": 10,
+        "copias_redundantes": 23,
+        "airtime_s": 32.8,
+        "sf": {
+          "9": 105,
+          "10": 3,
+          "11": 2,
+          "12": 2
+        },
+        "rssi_med": -124.6,
+        "snr_med": -6.4,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 1,
+        "horario_sd": 127,
+        "telemetria": {
+          "backlog_max": 124,
+          "dl_rssi_med": -116.0,
+          "dl_snr_med": -9.25,
+          "gps_sem_fix_uplinks": 1,
+          "sd_remontado": false,
+          "sd_falha_primeira": null
+        },
+        "eventos": {
+          "tx_dispositivo": 147,
+          "tx_ttn": 112,
+          "sd_completo": true,
+          "perda_subida": 0.2381,
+          "confirmados": 28,
+          "confirmados_com_ack": 23,
+          "taxa_ack": 0.8214,
+          "sem_ack_subida": 3,
+          "sem_ack_descida": 2,
+          "tentativas_media_conf": 3.5357,
+          "dr": {
+            "0": 7,
+            "1": 3,
+            "2": 5,
+            "3": 132
+          }
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "coleta": "2026-10-30_rota-utfpr",
+      "sessao": "260D9432",
+      "rota": "mesma rota de 26/10 (saída e volta à base)",
+      "condicoes": "tarde; piso SF9; SD funcionando desde o boot",
+      "notas": "encerrado com reinicio as 18:10:00, fila ainda drenando (backlog ~130)",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": ""
+      },
+      "nome_na_coleta": "Percurso 5",
+      "data": "2026-10-30",
+      "metricas": {
+        "inicio": "2026-10-30 17:47:32",
+        "fim": "18:09:58",
+        "duracao_min": 22.4,
+        "uplinks": 117,
+        "uplinks_novos": 34,
+        "uplinks_retx": 83,
+        "gerados": 136,
+        "recebidos": 90,
+        "entrega": 0.6618,
+        "pulados": 6,
+        "pendentes": 40,
+        "ids_pulados": [
+          11,
+          22,
+          25,
+          29,
+          31,
+          38
+        ],
+        "ids_pulados_no_ar": [
+          11,
+          22,
+          25,
+          29,
+          31,
+          38
+        ],
+        "entrega_ate_ponteiro": 0.8909,
+        "apagao_s": 373,
+        "apagao_gerados": 37,
+        "apagao_recebidos": 31,
+        "entrega_apagao": 0.8378,
+        "dreno_s": 562,
+        "dreno_por_apagao": 1.51,
+        "atraso_apagao_med_s": 530,
+        "atraso_apagao_max_s": 569,
+        "atraso_fora_med_s": 10,
+        "copias_redundantes": 27,
+        "airtime_s": 32.2,
+        "sf": {
+          "9": 114,
+          "10": 1,
+          "12": 2
+        },
+        "rssi_med": -124.4,
+        "snr_med": -4.0,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 1,
+        "horario_sd": 135,
+        "telemetria": {
+          "backlog_max": 130,
+          "dl_rssi_med": -115.0,
+          "dl_snr_med": -10.25,
+          "gps_sem_fix_uplinks": 1,
+          "sd_remontado": false,
+          "sd_falha_primeira": null
+        },
+        "eventos": {
+          "tx_dispositivo": 142,
+          "tx_ttn": 117,
+          "sd_completo": true,
+          "perda_subida": 0.1761,
+          "confirmados": 30,
+          "confirmados_com_ack": 24,
+          "taxa_ack": 0.8,
+          "sem_ack_subida": 3,
+          "sem_ack_descida": 3,
+          "tentativas_media_conf": 3.7,
+          "dr": {
+            "0": 6,
+            "1": 5,
+            "2": 8,
+            "3": 123
+          }
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "coleta": "2026-10-30_rota-utfpr",
+      "sessao": "260D346C",
+      "rota": "mesma rota de 26/10 (saída e volta à base)",
+      "condicoes": "tarde; piso SF9; SD funcionando desde o boot",
+      "notas": "encerrado com reinicio as 18:32:27, fila ainda drenando (backlog ~130); id 114 chegou como dado novo as 18:29:18",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": ""
+      },
+      "nome_na_coleta": "Percurso 6",
+      "data": "2026-10-30",
+      "metricas": {
+        "inicio": "2026-10-30 18:10:13",
+        "fim": "18:32:11",
+        "duracao_min": 22.0,
+        "uplinks": 135,
+        "uplinks_novos": 36,
+        "uplinks_retx": 99,
+        "gerados": 132,
+        "recebidos": 107,
+        "entrega": 0.8106,
+        "pulados": 8,
+        "pendentes": 17,
+        "ids_pulados": [
+          1,
+          28,
+          38,
+          63,
+          72,
+          83,
+          84,
+          85
+        ],
+        "ids_pulados_no_ar": [
+          28,
+          38,
+          83,
+          84,
+          85
+        ],
+        "entrega_ate_ponteiro": 0.92,
+        "apagao_s": 373,
+        "apagao_gerados": 37,
+        "apagao_recebidos": 35,
+        "entrega_apagao": 0.9459,
+        "dreno_s": 613,
+        "dreno_por_apagao": 1.64,
+        "atraso_apagao_med_s": 549,
+        "atraso_apagao_max_s": 620,
+        "atraso_fora_med_s": 49,
+        "copias_redundantes": 28,
+        "airtime_s": 36.9,
+        "sf": {
+          "9": 131,
+          "10": 2,
+          "12": 2
+        },
+        "rssi_med": -124.7,
+        "snr_med": -5.1,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 1,
+        "horario_sd": 131,
+        "telemetria": {
+          "backlog_max": 130,
+          "dl_rssi_med": -114.0,
+          "dl_snr_med": -9.75,
+          "gps_sem_fix_uplinks": 1,
+          "sd_remontado": false,
+          "sd_falha_primeira": null
+        },
+        "eventos": {
+          "tx_dispositivo": 159,
+          "tx_ttn": 135,
+          "sd_completo": true,
+          "perda_subida": 0.1509,
+          "confirmados": 30,
+          "confirmados_com_ack": 25,
+          "taxa_ack": 0.8333,
+          "sem_ack_subida": 3,
+          "sem_ack_descida": 2,
+          "tentativas_media_conf": 3.2333,
+          "dr": {
+            "0": 6,
+            "1": 2,
+            "2": 7,
+            "3": 144
+          }
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "coleta": "2026-10-30_rota-utfpr",
+      "sessao": "260DC960",
+      "rota": "mesma rota de 26/10 (saída e volta à base)",
+      "condicoes": "tarde; piso SF9; SD falhou no boot (flags) neste percurso",
+      "notas": "SD falhou no boot e nao remontou durante o percurso (sem data.csv/eventos.csv deste teste); enlace da base ruim no fim (SNR -13 a -14 dB, SF10 pontual); id 114 nao chegou como dado novo; encerrado com a fila drenando",
+      "firmware": {
+        "env": "ttgo-t-beam",
+        "commit": "",
+        "notas": ""
+      },
+      "nome_na_coleta": "Percurso 7",
+      "data": "2026-10-30",
+      "metricas": {
+        "inicio": "2026-10-30 18:32:27",
+        "fim": "18:55:44",
+        "duracao_min": 23.3,
+        "uplinks": 130,
+        "uplinks_novos": 37,
+        "uplinks_retx": 93,
+        "gerados": 134,
+        "recebidos": 99,
+        "entrega": 0.7388,
+        "pulados": 24,
+        "pendentes": 11,
+        "ids_pulados": [
+          8,
+          13,
+          14,
+          25,
+          26,
+          37,
+          58,
+          64,
+          67,
+          68,
+          77,
+          87,
+          89,
+          97,
+          98,
+          100,
+          103,
+          110,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119
+        ],
+        "ids_pulados_no_ar": [
+          8,
+          13,
+          14,
+          25,
+          26,
+          37,
+          58,
+          67,
+          68,
+          77,
+          87,
+          89,
+          97,
+          98,
+          100,
+          103,
+          110,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119
+        ],
+        "entrega_ate_ponteiro": 0.8017,
+        "apagao_s": 364,
+        "apagao_gerados": 36,
+        "apagao_recebidos": 31,
+        "entrega_apagao": 0.8611,
+        "dreno_s": 532,
+        "dreno_por_apagao": 1.46,
+        "atraso_apagao_med_s": 533,
+        "atraso_apagao_max_s": 544,
+        "atraso_fora_med_s": 9,
+        "copias_redundantes": 31,
+        "airtime_s": 35.0,
+        "sf": {
+          "9": 125,
+          "10": 3,
+          "11": 1,
+          "12": 1
+        },
+        "rssi_med": -124.4,
+        "snr_med": -5.0,
+        "gateways": [
+          "tcc-2-utfpr-thi"
+        ],
+        "pontos_sem_fix": 1,
+        "horario_sd": null,
+        "telemetria": {
+          "backlog_max": 136,
+          "dl_rssi_med": -116,
+          "dl_snr_med": -7.0,
+          "gps_sem_fix_uplinks": 1,
+          "sd_remontado": false,
+          "sd_falha_primeira": "18:32:27"
+        }
+      }
+    }
+  ]
+}
