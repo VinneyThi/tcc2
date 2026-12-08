@@ -23,6 +23,7 @@ src/
   fila1.h, fila1.cpp      fila duplamente encadeada do buffer e do backup
 lib/                      LMIC e TinyGPS++
 analise/                  análise dos testes de campo a partir da TTN
+bancada/                  testes controlados (gateway derrubado por SSH)
 ```
 
 ## O algoritmo
@@ -88,3 +89,12 @@ uso, em [`analise/README.md`](analise/README.md).
 
 Os dados brutos (uplinks e arquivos do SD) trazem a rota percorrida e não
 fazem parte do repositório: o catálogo guarda só as métricas.
+
+## Testes controlados
+
+A pasta [`bancada/`](bancada/) automatiza os testes em bancada: derruba o
+serviço do *gateway* por SSH em instantes programados, captura a saída serial
+do T-Beam e a confronta com o registro do servidor de rede da TTN. Os cenários
+T1 (interrupção de ~20 min) e T2 (T1 com quedas curtas durante a recuperação)
+são os da comparação entre o algoritmo original e o corrigido. Instruções em
+[`bancada/README.md`](bancada/README.md).

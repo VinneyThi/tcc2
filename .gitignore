@@ -8,5 +8,9 @@ include/credenciais.h
 # analise: segredos e dados brutos dos testes de campo (trazem a rota)
 analise/config.toml
 analise/catalogo/coletas/
+
+# bancada: segredos (chave da TTN, acesso ao gateway) e saídas das execuções
+bancada/config.toml
+bancada/runs/
 __pycache__/
 .venv/

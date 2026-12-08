@@ -1,0 +1,13 @@
+# pyserial e requests ja vem instalados com o PlatformIO Core.
+# paramiko e a unica dependencia realmente nova, e so e necessaria porque a
+# autenticacao no Raspberry Pi e por usuario/senha. Com chave SSH daria para
+# usar o ssh.exe nativo do Windows e nao instalar nada.
+pyserial>=3.5
+requests>=2.31
+paramiko>=3.4
+
+# Opcionais, so para graficos. O pipeline NAO depende deles: report.py emite
+# markdown + CSV por padrao.
+# matplotlib>=3.8
+# pandas>=2.2
+

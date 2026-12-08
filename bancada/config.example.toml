@@ -1,0 +1,55 @@
+# Copie para bancada/config.toml e preencha. config.toml e GITIGNORED.
+#
+# Qualquer campo pode vir de variavel de ambiente em vez do arquivo, no formato
+# HARNESS_<SECAO>_<CHAVE>. A variavel sempre vence. Use isso para a senha do Pi
+# e para a chave da TTN se preferir nao escreve-las em disco:
+#
+#   $env:HARNESS_GATEWAY_PASSWORD = "..."
+#   $env:HARNESS_TTN_API_KEY      = "NNSXS...."
+
+[serial]
+# "auto" escolhe a unica porta disponivel; senao especifique (ex. "COM3").
+port = "auto"
+baud = 115200
+# Abrir a porta reseta a placa (auto-reset por DTR do CH9102). Isso e
+# proposital: o reset e o t0 canonico do run. So desligue se souber por que.
+reset_on_open = true
+
+[ttn]
+region = "au1"                 # au1 | eu1 | nam1
+app_id = ""                    # id da aplicacao na TTN
+device_id = ""                 # opcional: filtra o storage por end-device
+# ATENCAO: gere uma chave NOVA com escopo minimo. A chave precisa de
+#   - "Read application traffic (uplink and downlink)"  (as:read)
+#   - "Read event stream"                               (events:read)
+# Nunca reutilize uma chave que ja circulou fora daqui.
+api_key = ""
+storage_window = "12h"         # parametro `last` da Storage Integration
+page_limit = 1000              # a API trunca em 1000; o cliente pagina com `after`
+
+[gateway]
+# Raspberry Pi que roda o packet forwarder / servico da TTN.
+host = ""
+port = 22
+user = ""
+password = ""                  # prefira HARNESS_GATEWAY_PASSWORD
+unit = "ttn-service"           # nome da unit systemd a parar/iniciar
+sudo = true
+# Porta UDP do Semtech packet forwarder, usada pelo modo ACK-ONLY via iptables.
+udp_forwarder_port = 1700
+# auto     -> detecta o tipo de forwarder com `systemctl cat` e escolhe
+# iptables -> derruba so o downlink (PULL_RESP) do Semtech UDP
+# rx1delay -> muda o Rx1Delay do end-device na TTN (Basics Station)
+# none     -> so o modo TOTAL fica disponivel
+ack_only_mode = "auto"
+
+[run]
+backlog_target = 120           # pacotes a acumular em T1/T2
+gps_period_s = 10              # loop2() gera 1 ponto a cada 10 s (main.cpp:1155)
+heap_floor = 40000             # aborta o run se `Memo` cair abaixo disso
+outage_recall_threshold = 0.60 # criterio de aprovacao do T1, declarado ANTES do run
+stall_timeout_s = 120          # sem EV_TXSTART/EV_TXCOMPLETE por isso = travamento
+seed = 20260828                # semente do RNG das quedas aleatorias do T2
+# Variante gravada na placa: "ttgo-t-beam" (com as correcoes) ou
+# "ttgo-t-beam-original" (original, para o A/B).
+pio_env = "ttgo-t-beam"
